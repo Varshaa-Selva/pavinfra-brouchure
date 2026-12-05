@@ -6,18 +6,16 @@
   <title>PAV Infra Developers — Company Profile</title>
   <meta name="description" content="PAV Infra Developers, Chennai — excavation, piling, roads, ready-mix concrete and infrastructure. ISO 9001:2015 certified. Company profile and project portfolio.">
   <link rel="icon" href="assets/logo-dark.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap">
-  <link rel="preload" as="image" href="assets/site/hero.webp" fetchpriority="high">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="preload" as="image" href="assets/site/hero.jpg" fetchpriority="high">
   <link rel="stylesheet" href="brochure.css">
 </head>
 <body>
 <main class="brochure">
 
 <!-- 01 COVER -->
-<section class="sheet sheet--dark cover" aria-label="Cover">
-  <div class="cover-bg"><img src="assets/site/hero.webp" alt="" fetchpriority="high"></div>
+<section class="sheet sheet--dark cover" data-no="01" style="--p:3.3%" aria-label="Cover">
+  <div class="cover-bg"><img src="assets/site/hero.jpg" alt="" fetchpriority="high"></div>
   <div class="cover-inner">
     <img class="cover-logo" src="assets/logo.svg" alt="PAV Infra Developers">
     <div class="cover-copy">
@@ -29,6 +27,12 @@
         <span class="chip">Best Safety &amp; Performance Award</span>
       </div>
     </div>
+    <aside class="cover-stats" aria-label="PAV Infra at a glance">
+      <p><span class="num">20+</span>Years of excellence</p>
+      <p><span class="num">500+</span>Team members</p>
+      <p><span class="num">1000+</span>Projects completed</p>
+      <p><span class="num">50+</span>Awards won</p>
+    </aside>
     <div class="cover-bar">
       <p><b>Web</b>www.pavinfradevelopers.com</p>
       <p><b>Phone</b>044 4864 5136</p>
@@ -39,10 +43,10 @@
 </section>
 
 <!-- 02 MD'S DESK -->
-<section class="sheet" aria-labelledby="md-h">
+<section class="sheet" data-no="02" style="--p:6.7%" aria-labelledby="md-h">
   <header class="sheet-head"><img src="assets/logo-dark.svg" alt="PAV Infra Developers"><span class="section-tag">Leadership</span></header>
   <div class="split split--5-7">
-    <figure class="photo fill"><img src="assets/site/teamHuddle.webp" alt="PAV engineers in a site briefing" loading="lazy"><figcaption>Safety first, every shift</figcaption></figure>
+    <figure class="photo fill"><img src="assets/site/building.jpg" alt="Aerial view of a completed PAV-built building and approach" loading="lazy"></figure>
     <div class="stack center-y">
       <p class="eyebrow">From the MD's desk</p>
       <h2 id="md-h" class="display h-md">Our leadership</h2>
@@ -54,11 +58,11 @@
       </div>
     </div>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">02 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">02 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 03 ABOUT -->
-<section class="sheet sheet--dark" aria-labelledby="about-h">
+<section class="sheet sheet--dark" data-no="03" style="--p:10.0%" aria-labelledby="about-h">
   <header class="sheet-head"><img src="assets/logo.svg" alt="PAV Infra Developers"><span class="section-tag">About us</span></header>
   <div class="split split--7-5">
     <div class="stack">
@@ -74,7 +78,7 @@
       </div>
     </div>
     <div class="stack">
-      <figure class="photo" style="height:330px"><img src="assets/site/pavExcavator.webp" alt="PAV-branded excavator on site" loading="lazy"></figure>
+      <figure class="photo" style="height:330px"><img src="assets/site/pavExcavator.jpg" alt="PAV-branded excavator on site" loading="lazy"></figure>
       <p class="lede" style="font-weight:700">We are the aspiring builders creating a strong foundation for tomorrow.</p>
       <ul class="ticks">
         <li>Excellence across every facet of construction and engineering</li>
@@ -83,14 +87,14 @@
       </ul>
     </div>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">03 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">03 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 04 VISION & MISSION -->
-<section class="sheet" aria-labelledby="vm-h">
+<section class="sheet" data-no="04" style="--p:13.3%" aria-labelledby="vm-h">
   <header class="sheet-head"><img src="assets/logo-dark.svg" alt="PAV Infra Developers"><span class="section-tag">Vision &amp; mission</span></header>
   <p class="eyebrow">What drives us</p>
-  <h2 id="vm-h" class="display h-md" style="margin-top:16px">A one-stop partner for <span class="accent">engineering-based industries</span></h2>
+  <h2 id="vm-h" class="display h-md" style="margin-top:12px">A one-stop partner for <span class="accent">engineering-based industries</span></h2>
   <div class="vm">
     <article class="vm-card vm-card--dark">
       <h3 class="display">Our vision</h3>
@@ -110,11 +114,15 @@
       </ol>
     </article>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">04 <span>/</span> 32</span></footer>
+  <div class="partners">
+    <p class="eyebrow">Our partners &amp; clients</p>
+    <ul class="partner-list"><li>Larsen &amp; Toubro</li><li>Tata Projects</li><li>ITD Cementation India</li><li>Kamarajar Port</li><li>Afcons Infrastructure</li><li>HCC</li><li>NTECL</li><li>IVRCL Infrastructure</li><li>Gammon India</li><li>Transrail Lighting</li><li>Sical</li><li>SPL Infrastructure</li><li>P&amp;C Infrastructure</li><li>Srinivasa Edifice</li><li>UltraTech Cement</li><li>J Kumar Infraprojects</li><li>G Square Realtors</li><li>Sameera Foundations</li><li>Susee Homes</li><li>Nova Life Space</li><li>RK Reliable Real Estate</li><li>Dineshchandra R Agarwal Infracon</li><li>Nu Tech Realty Projects</li><li>EVP Film City</li><li>RMZ</li><li>Olympia</li></ul>
+  </div>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">04 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 05 TIMELINE -->
-<section class="sheet sheet--dark" aria-labelledby="tl-h">
+<section class="sheet sheet--dark" data-no="05" style="--p:16.7%" aria-labelledby="tl-h">
   <header class="sheet-head"><img src="assets/logo.svg" alt="PAV Infra Developers"><span class="section-tag">Our journey</span></header>
   <p class="eyebrow">Two decades of building India</p>
   <h2 id="tl-h" class="display h-md" style="margin-top:14px">From the first cut of earth<br>to <span class="accent">Chennai Metro</span></h2>
@@ -128,15 +136,15 @@
     <li class="tl-item"><p class="num">2026</p><span class="dot"></span><h3>Metro &amp; landmark sites</h3><p>Chennai Metro Phase 2 packages with Tata Projects, L&amp;T and ITD Cementation; RMZ, Olympia and EVP Trade Center.</p></li>
   </ol>
   <div class="strip">
-    <figure class="photo"><img src="assets/site/aerialDig.webp" alt="Deep excavation seen from above" loading="lazy"><figcaption>Deep excavation</figcaption></figure>
-    <figure class="photo"><img src="assets/site/yard.webp" alt="PAV batching yard from above" loading="lazy"><figcaption>Batching yard</figcaption></figure>
-    <figure class="photo"><img src="assets/site/buildingAerial.webp" alt="Finished building from above" loading="lazy"><figcaption>Finished structures</figcaption></figure>
+    <figure class="photo"><img src="assets/site/aerialDig.jpg" alt="Deep excavation seen from above" loading="lazy"><figcaption>Deep excavation</figcaption></figure>
+    <figure class="photo"><img src="assets/site/yard.jpg" alt="PAV batching yard from above" loading="lazy"><figcaption>Batching yard</figcaption></figure>
+    <figure class="photo"><img src="assets/site/buildingAerial.jpg" alt="Finished building from above" loading="lazy"><figcaption>Finished structures</figcaption></figure>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">05 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">05 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 06 SERVICES OVERVIEW -->
-<section class="sheet" aria-labelledby="svc-h">
+<section class="sheet" data-no="06" style="--p:20.0%" aria-labelledby="svc-h">
   <header class="sheet-head"><img src="assets/logo-dark.svg" alt="PAV Infra Developers"><span class="section-tag">Our services</span></header>
   <div class="reg-head">
     <div>
@@ -165,137 +173,137 @@
     <span class="chip">Plots &amp; interiors</span>
     <span class="chip">Land &amp; infrastructure development</span>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">06 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">06 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 07 SERVICES 01–02 -->
-<section class="sheet sheet--dark" aria-label="Services 01 and 02">
+<section class="sheet sheet--dark" data-no="07" style="--p:23.3%" aria-label="Services 01 and 02">
   <header class="sheet-head"><img src="assets/logo.svg" alt="PAV Infra Developers"><span class="section-tag">Services · 01–02</span></header>
   <div class="svc-pair">
     <article class="svc-row">
-      <figure class="photo"><img src="assets/site/excavation.webp" alt="Excavator working on a deep excavation" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/excavation.jpg" alt="Excavator working on a deep excavation" loading="lazy"></figure>
       <div class="svc-text"><p class="num">01</p><h2 class="display">Excavation work</h2>
         <p class="body">Excavation work covers trenching, shafts and tunnelling, all carried out with advanced machinery — excavators, long reach excavators, dumpers, chain dozers, backhoe loaders, graders and more.</p>
         <div class="chip-row"><span class="chip">Trenching</span><span class="chip">Shafts</span><span class="chip">Tunnelling</span><span class="chip">Muck disposal</span></div></div>
     </article>
     <article class="svc-row">
-      <figure class="photo"><img src="assets/site/piling.webp" alt="Piling rig on a construction site" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/piling.jpg" alt="Piling rig on a construction site" loading="lazy"></figure>
       <div class="svc-text"><p class="num">02</p><h2 class="display">Pile foundation work</h2>
         <p class="body">A comprehensive range of pile foundation services, delivered with unique quality and state-of-the-art technology.</p>
         <div class="chip-row"><span class="chip">Metro rail piling</span><span class="chip">Tower pile foundations</span><span class="chip">Piling &amp; shoring</span></div></div>
     </article>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">07 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">07 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 08 SERVICES 03–04 -->
-<section class="sheet" aria-label="Services 03 and 04">
+<section class="sheet" data-no="08" style="--p:26.7%" aria-label="Services 03 and 04">
   <header class="sheet-head"><img src="assets/logo-dark.svg" alt="PAV Infra Developers"><span class="section-tag">Services · 03–04</span></header>
   <div class="svc-pair">
     <article class="svc-row">
-      <figure class="photo"><img src="assets/site/road.webp" alt="Finished road lined with trees" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/road.jpg" alt="Finished road lined with trees" loading="lazy"></figure>
       <div class="svc-text"><p class="num">03</p><h2 class="display">Roads, bridges &amp; culverts</h2>
         <p class="body">Bridge and flyover construction, together with road and culvert projects featuring long spans, calls for specialised construction methods — including opportunities in hybrid-annuity model (HAM) highway projects.</p>
         <div class="chip-row"><span class="chip">Bridges &amp; flyovers</span><span class="chip">Roads</span><span class="chip">Culverts</span></div></div>
     </article>
     <article class="svc-row">
-      <figure class="photo"><img src="assets/site/svc-drains.webp" alt="Covered storm water drain beside a road" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/svc-drains.jpg" alt="Covered storm water drain beside a road" loading="lazy"></figure>
       <div class="svc-text"><p class="num">04</p><h2 class="display">Storm water drains</h2>
         <p class="body">PAV offers a range of proven RCC and precast solutions for storm water drainage. Our RCC pipes, box culverts and precast manholes are essential components of any modern sewer system.</p>
         <div class="chip-row"><span class="chip">RCC pipes</span><span class="chip">Box culverts</span><span class="chip">Precast manholes</span></div></div>
     </article>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">08 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">08 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 09 SERVICES 05–06 -->
-<section class="sheet sheet--dark" aria-label="Services 05 and 06">
+<section class="sheet sheet--dark" data-no="09" style="--p:30.0%" aria-label="Services 05 and 06">
   <header class="sheet-head"><img src="assets/logo.svg" alt="PAV Infra Developers"><span class="section-tag">Services · 05–06</span></header>
   <div class="svc-pair">
     <article class="svc-row">
-      <figure class="photo"><img src="assets/site/silos.webp" alt="RMC batching plant silos" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/silos.jpg" alt="RMC batching plant silos" loading="lazy"></figure>
       <div class="svc-text"><p class="num">05</p><h2 class="display">Ready mix concrete (RMC)</h2>
         <p class="body">Our aim is to extend the life of concrete structures while reducing their environmental footprint to zero or achieving a net positive impact. A dedicated team delivers high-quality concrete at any location and any height.</p>
         <div class="chip-row"><span class="chip chip--brand">45–60 cum batching plants</span><span class="chip">Any location, any height</span></div></div>
     </article>
     <article class="svc-row">
-      <figure class="photo"><img src="assets/site/svc-pipeline.webp" alt="Large-diameter pipeline being laid in a trench" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/svc-pipeline.jpg" alt="Large-diameter pipeline being laid in a trench" loading="lazy"></figure>
       <div class="svc-text"><p class="num">06</p><h2 class="display">DI &amp; GI pipeline works</h2>
         <p class="body">Extensive experience and expertise in providing, laying, jointing and testing water, sewage and effluent pipelines.</p>
         <div class="chip-row"><span class="chip">Water</span><span class="chip">Sewage</span><span class="chip">Effluent</span></div></div>
     </article>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">09 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">09 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 10 SERVICES 07–08 -->
-<section class="sheet" aria-label="Services 07 and 08">
+<section class="sheet" data-no="10" style="--p:33.3%" aria-label="Services 07 and 08">
   <header class="sheet-head"><img src="assets/logo-dark.svg" alt="PAV Infra Developers"><span class="section-tag">Services · 07–08</span></header>
   <div class="svc-pair">
     <article class="svc-row">
-      <figure class="photo"><img src="assets/site/svc-transmission.webp" alt="Transmission line towers at sunset" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/svc-transmission.jpg" alt="Transmission line towers at sunset" loading="lazy"></figure>
       <div class="svc-text"><p class="num">07</p><h2 class="display">Transmission line tower foundation</h2>
         <p class="body">We support the planning and construction of transmission lines, with high-quality management and a focus on timeline adherence, piling and foundation work.</p>
         <div class="chip-row"><span class="chip">Planning</span><span class="chip">Tower piling</span><span class="chip">Foundations</span></div></div>
     </article>
     <article class="svc-row">
-      <figure class="photo"><img src="assets/site/svc-solar.webp" alt="Rooftop solar panels seen from above" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/svc-solar.jpg" alt="Rooftop solar panels seen from above" loading="lazy"></figure>
       <div class="svc-text"><p class="num">08</p><h2 class="display">Solar solutions</h2>
         <p class="body">We design, implement, install and maintain solar power systems. Whether for a commercial complex or your own home, we deliver high-quality, sustainable solar power — including solar street lighting.</p>
         <div class="chip-row"><span class="chip">Commercial</span><span class="chip">Residential</span><span class="chip">Solar street lights</span></div></div>
     </article>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">10 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">10 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 11 SERVICES 09–10 -->
-<section class="sheet sheet--dark" aria-label="Services 09 and 10">
+<section class="sheet sheet--dark" data-no="11" style="--p:36.7%" aria-label="Services 09 and 10">
   <header class="sheet-head"><img src="assets/logo.svg" alt="PAV Infra Developers"><span class="section-tag">Services · 09–10</span></header>
   <div class="svc-pair">
     <article class="svc-row">
-      <figure class="photo"><img src="assets/site/svc-asphalt.webp" alt="Fresh asphalt being laid on a road" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/svc-asphalt.jpg" alt="Fresh asphalt being laid on a road" loading="lazy"></figure>
       <div class="svc-text"><p class="num">09</p><h2 class="display">Asphalt mix supply</h2>
         <p class="body">Our quality control team oversees mix design to client specifications, and our modern asphalt plants and machinery keep every project on schedule.</p>
         <div class="chip-row"><span class="chip chip--brand">Up to 60 TPH</span><span class="chip">Bitumen mix</span><span class="chip">Quality controlled</span></div></div>
     </article>
     <article class="svc-row">
-      <figure class="photo"><img src="assets/site/roadGround.webp" alt="Concrete road with landscaped median" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/roadGround.jpg" alt="Concrete road with landscaped median" loading="lazy"></figure>
       <div class="svc-text"><p class="num">10</p><h2 class="display">PQC concrete roads</h2>
         <p class="body">Our diverse experience and highly skilled team, paired with the industry's top technology, let us meet the demands of any project — from small access roads to major highways.</p>
         <div class="chip-row"><span class="chip">Access roads</span><span class="chip">Highways</span></div></div>
     </article>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">11 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">11 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 12 SERVICES 11–12 -->
-<section class="sheet" aria-label="Services 11 and 12">
+<section class="sheet" data-no="12" style="--p:40.0%" aria-label="Services 11 and 12">
   <header class="sheet-head"><img src="assets/logo-dark.svg" alt="PAV Infra Developers"><span class="section-tag">Services · 11–12</span></header>
   <div class="svc-pair">
     <article class="svc-row">
-      <figure class="photo"><img src="assets/site/svc-warehouse.webp" alt="Interior of a large steel warehouse" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/svc-warehouse.jpg" alt="Interior of a large steel warehouse" loading="lazy"></figure>
       <div class="svc-text"><p class="num">11</p><h2 class="display">Buildings, warehouses &amp; PEB</h2>
         <p class="body">A professional project team designs and constructs buildings of varying heights to the highest quality, and warehouses that meet client needs within budget. Across services, industrial, retail, hospitality, healthcare and IT sectors, we design contemporary industrial spaces with a distinctive style.</p>
         <div class="chip-row"><span class="chip">Residential</span><span class="chip">Industrial</span><span class="chip">Warehouses</span><span class="chip">PEB structures</span></div></div>
     </article>
     <article class="svc-row">
-      <figure class="photo"><img src="assets/site/estate.webp" alt="Aerial view of a developed layout with roads" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/estate.jpg" alt="Aerial view of a developed layout with roads" loading="lazy"></figure>
       <div class="svc-text"><p class="num">12</p><h2 class="display">Land development &amp; landscaping</h2>
         <p class="body">Sustainable, space-efficient layouts with roads, drainage, streetlights and landscaped parks. Our landscape architects bring natural elements into construction sites, highways, layouts and parks — and we recycle all our waste for a cleaner environment.</p>
         <div class="chip-row"><span class="chip">Layouts</span><span class="chip">Roads &amp; drainage</span><span class="chip">Streetlights</span><span class="chip">Parks</span></div></div>
     </article>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">12 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">12 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 13 WHY WE STAND APART -->
-<section class="sheet sheet--dark" aria-labelledby="why-h">
+<section class="sheet sheet--dark" data-no="13" style="--p:43.3%" aria-labelledby="why-h">
   <header class="sheet-head"><img src="assets/logo.svg" alt="PAV Infra Developers"><span class="section-tag">Why PAV</span></header>
   <div class="split" style="grid-template-columns:380px 1fr;gap:48px">
     <div class="stack">
       <p class="eyebrow">Why we stand apart</p>
       <h2 id="why-h" class="display h-md">Built on machines, people and <span class="accent">discipline</span></h2>
-      <figure class="photo" style="flex:1;min-height:0"><img src="assets/site/nightPlant.webp" alt="RMC plant lit up at night" loading="lazy"><figcaption>RMC plant, after dark</figcaption></figure>
+      <figure class="photo" style="flex:1;min-height:0"><img src="assets/site/nightPlant.jpg" alt="RMC plant lit up at night" loading="lazy"><figcaption>RMC plant, after dark</figcaption></figure>
     </div>
     <div class="pillars">
       <article class="card pillar"><h3><span class="num">01</span>Plant &amp; machinery</h3>
@@ -308,11 +316,11 @@
         <p class="body">PAV's SHE policy is built around zero harm — maintaining high standards for sustainable operations and long-term competitiveness while adhering to corporate governance.</p></article>
     </div>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">13 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">13 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 14 PROCESS -->
-<section class="sheet" aria-labelledby="proc-h">
+<section class="sheet" data-no="14" style="--p:46.7%" aria-labelledby="proc-h">
   <header class="sheet-head"><img src="assets/logo-dark.svg" alt="PAV Infra Developers"><span class="section-tag">Our process</span></header>
   <div class="reg-head">
     <div>
@@ -329,11 +337,11 @@
     <li class="card step"><p class="num">05</p><h3>Continuous supervision</h3><p>Engineers on the ground, watching quality and safety every day.</p></li>
     <li class="card step"><p class="num">06</p><h3>Timely QC</h3><p>Early quality checks that reduce rework and protect your budget.</p></li>
   </ol>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">14 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">14 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 15 SAFETY -->
-<section class="sheet sheet--dark" aria-labelledby="safe-h">
+<section class="sheet sheet--dark" data-no="15" style="--p:50.0%" aria-labelledby="safe-h">
   <header class="sheet-head"><img src="assets/logo.svg" alt="PAV Infra Developers"><span class="section-tag">Safety</span></header>
   <div class="split" style="grid-template-columns:1.25fr 1fr;gap:48px">
     <div class="stack">
@@ -352,15 +360,15 @@
       </div>
     </div>
     <div class="stack">
-      <figure class="photo" style="flex:1;min-height:0"><img src="assets/site/teamSite.webp" alt="PAV site team in full protective equipment" loading="lazy"></figure>
+      <figure class="photo" style="flex:1;min-height:0"><img src="assets/site/teamSite.jpg" alt="PAV site team in full protective equipment" loading="lazy"></figure>
       <div class="chip-row"><span class="chip chip--brand">Best Safety Conscious Subcontractor · 2023</span><span class="chip">Premiere Performance Subcontractor · 2025</span></div>
     </div>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">15 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">15 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 16 RECOGNITION -->
-<section class="sheet" aria-labelledby="rec-h">
+<section class="sheet" data-no="16" style="--p:53.3%" aria-labelledby="rec-h">
   <header class="sheet-head"><img src="assets/logo-dark.svg" alt="PAV Infra Developers"><span class="section-tag">Recognition</span></header>
   <div class="split" style="grid-template-columns:400px 1fr;gap:40px">
     <div class="iso">
@@ -389,11 +397,11 @@
       </div>
     </div>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">16 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">16 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 17 RMZ -->
-<section class="sheet sheet--dark" aria-labelledby="rmz-h">
+<section class="sheet sheet--dark" data-no="17" style="--p:56.7%" aria-labelledby="rmz-h">
   <header class="sheet-head"><img src="assets/logo.svg" alt="PAV Infra Developers"><span class="section-tag">Key projects · New</span></header>
   <div class="proj">
     <div class="proj-info">
@@ -407,21 +415,21 @@
       </dl>
     </div>
     <div class="gallery g8">
-      <figure class="photo"><img src="assets/site/site-rmz-1.webp" alt="RMZ site, aerial view of excavation" loading="lazy"></figure>
-      <figure class="photo"><img src="assets/site/site-rmz-2.webp" alt="RMZ excavation pit" loading="lazy"></figure>
-      <figure class="photo"><img src="assets/site/site-rmz-3.webp" alt="RMZ site with dump trucks" loading="lazy"></figure>
-      <figure class="photo"><img src="assets/site/site-rmz-4.webp" alt="RMZ site trucks lined up" loading="lazy"></figure>
-      <figure class="photo"><img src="assets/site/site-rmz-5.webp" alt="RMZ excavation edge" loading="lazy"></figure>
-      <figure class="photo"><img src="assets/site/site-rmz-6.webp" alt="Excavator at RMZ" loading="lazy"></figure>
-      <figure class="photo"><img src="assets/site/site-rmz-7.webp" alt="Excavator bucket at RMZ" loading="lazy"></figure>
-      <figure class="photo"><img src="assets/site/site-rmz-8.webp" alt="PAV team at RMZ site" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-rmz-1.jpg" alt="RMZ site, aerial view of excavation" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-rmz-2.jpg" alt="RMZ excavation pit" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-rmz-3.jpg" alt="RMZ site with dump trucks" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-rmz-4.jpg" alt="RMZ site trucks lined up" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-rmz-5.jpg" alt="RMZ excavation edge" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-rmz-6.jpg" alt="Excavator at RMZ" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-rmz-7.jpg" alt="Excavator bucket at RMZ" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-rmz-8.jpg" alt="PAV team at RMZ site" loading="lazy"></figure>
     </div>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">17 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">17 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 18 OLYMPIA -->
-<section class="sheet" aria-labelledby="oly-h">
+<section class="sheet" data-no="18" style="--p:60.0%" aria-labelledby="oly-h">
   <header class="sheet-head"><img src="assets/logo-dark.svg" alt="PAV Infra Developers"><span class="section-tag">Key projects · New</span></header>
   <div class="proj">
     <div class="proj-info">
@@ -435,21 +443,21 @@
       </dl>
     </div>
     <div class="gallery g8">
-      <figure class="photo"><img src="assets/site/site-olympia-1.webp" alt="Olympia site, aerial view" loading="lazy"></figure>
-      <figure class="photo"><img src="assets/site/site-olympia-2.webp" alt="Olympia site from above" loading="lazy"></figure>
-      <figure class="photo"><img src="assets/site/site-olympia-3.webp" alt="Olympia excavation" loading="lazy"></figure>
-      <figure class="photo"><img src="assets/site/site-olympia-4.webp" alt="Olympia excavation with towers behind" loading="lazy"></figure>
-      <figure class="photo"><img src="assets/site/site-olympia-5.webp" alt="Excavator at Olympia" loading="lazy"></figure>
-      <figure class="photo"><img src="assets/site/site-olympia-6.webp" alt="Olympia site at ground level" loading="lazy"></figure>
-      <figure class="photo"><img src="assets/site/site-olympia-7.webp" alt="Excavator digging at Olympia" loading="lazy"></figure>
-      <figure class="photo"><img src="assets/site/site-olympia-8.webp" alt="Excavator and spoil heap at Olympia" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-olympia-1.jpg" alt="Olympia site, aerial view" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-olympia-2.jpg" alt="Olympia site from above" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-olympia-3.jpg" alt="Olympia excavation" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-olympia-4.jpg" alt="Olympia excavation with towers behind" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-olympia-5.jpg" alt="Excavator at Olympia" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-olympia-6.jpg" alt="Olympia site at ground level" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-olympia-7.jpg" alt="Excavator digging at Olympia" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-olympia-8.jpg" alt="Excavator and spoil heap at Olympia" loading="lazy"></figure>
     </div>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">18 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">18 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 19 EVP TRADE CENTER -->
-<section class="sheet sheet--dark" aria-labelledby="evp-h">
+<section class="sheet sheet--dark" data-no="19" style="--p:63.3%" aria-labelledby="evp-h">
   <header class="sheet-head"><img src="assets/logo.svg" alt="PAV Infra Developers"><span class="section-tag">Key projects · New</span></header>
   <div class="proj">
     <div class="proj-info">
@@ -463,21 +471,21 @@
       </dl>
     </div>
     <div class="gallery g8">
-      <figure class="photo"><img src="assets/site/site-evp-3.webp" alt="EVP Trade &amp; Convention Centre entrance arch" loading="lazy"></figure>
-      <figure class="photo"><img src="assets/site/site-evp-1.webp" alt="EVP Trade Center approach, aerial view" loading="lazy"></figure>
-      <figure class="photo"><img src="assets/site/site-evp-2.webp" alt="EVP site roads from above" loading="lazy"></figure>
-      <figure class="photo"><img src="assets/site/site-evp-4.webp" alt="Entrance arch, front view" loading="lazy"></figure>
-      <figure class="photo"><img src="assets/site/site-evp-5.webp" alt="Finished road with kerb stones" loading="lazy"></figure>
-      <figure class="photo"><img src="assets/site/site-evp-6.webp" alt="Landscaped median on EVP road" loading="lazy"></figure>
-      <figure class="photo"><img src="assets/site/site-evp-7.webp" alt="Arch and approach road" loading="lazy"></figure>
-      <figure class="photo"><img src="assets/site/site-evp-8.webp" alt="EVP trade centre halls from above" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-evp-3.jpg" alt="EVP Trade &amp; Convention Centre entrance arch" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-evp-1.jpg" alt="EVP Trade Center approach, aerial view" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-evp-2.jpg" alt="EVP site roads from above" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-evp-4.jpg" alt="Entrance arch, front view" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-evp-5.jpg" alt="Finished road with kerb stones" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-evp-6.jpg" alt="Landscaped median on EVP road" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-evp-7.jpg" alt="Arch and approach road" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/site/site-evp-8.jpg" alt="EVP trade centre halls from above" loading="lazy"></figure>
     </div>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">19 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">19 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 20 TATA PROJECTS -->
-<section class="sheet" aria-labelledby="tata-h">
+<section class="sheet" data-no="20" style="--p:66.7%" aria-labelledby="tata-h">
   <header class="sheet-head"><img src="assets/logo-dark.svg" alt="PAV Infra Developers"><span class="section-tag">Key projects · Chennai Metro</span></header>
   <div class="proj">
     <div class="proj-info">
@@ -498,11 +506,11 @@
       <figure class="photo"><img src="assets/pdf/tata-4.jpg" alt="Metro tunnelling plant, Phase 2 corridor" loading="lazy"></figure>
     </div>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">20 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">20 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 21 L&T INNOVATION CAMPUS -->
-<section class="sheet sheet--dark" aria-labelledby="ltc-h">
+<section class="sheet sheet--dark" data-no="21" style="--p:70.0%" aria-labelledby="ltc-h">
   <header class="sheet-head"><img src="assets/logo.svg" alt="PAV Infra Developers"><span class="section-tag">Key projects</span></header>
   <div class="proj">
     <div class="proj-info">
@@ -525,11 +533,11 @@
       <figure class="photo"><img src="assets/pdf/lt-campus-6.jpg" alt="Aerial view of L&amp;T campus site" loading="lazy"></figure>
     </div>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">21 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">21 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 22 METRO PACKAGES: L&T PILING + ITD -->
-<section class="sheet" aria-label="Chennai Metro packages: L&amp;T piling and ITD Cementation">
+<section class="sheet" data-no="22" style="--p:73.3%" aria-label="Chennai Metro packages: L&amp;T piling and ITD Cementation">
   <header class="sheet-head"><img src="assets/logo-dark.svg" alt="PAV Infra Developers"><span class="section-tag">Key projects · Chennai Metro</span></header>
   <div class="duo">
     <article class="duo-col" aria-labelledby="ltp-h">
@@ -553,7 +561,7 @@
     </article>
     <article class="duo-col" aria-labelledby="itd-h">
       <div class="duo-top">
-        <img class="proj-logo" src="assets/clients/5.webp" alt="ITD Cementation">
+        <img class="proj-logo" src="assets/clients/5.png" alt="ITD Cementation">
         <div>
           <h2 id="itd-h" class="display h-sm">ITD Cementation India Ltd</h2>
           <p class="body">ECV01 casting yard foundation work.</p>
@@ -570,11 +578,11 @@
       </div>
     </article>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">22 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">22 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 23 G SQUARE -->
-<section class="sheet sheet--dark" aria-labelledby="gsq-h">
+<section class="sheet sheet--dark" data-no="23" style="--p:76.7%" aria-labelledby="gsq-h">
   <header class="sheet-head"><img src="assets/logo.svg" alt="PAV Infra Developers"><span class="section-tag">Key projects · Land development</span></header>
   <div class="proj">
     <div class="proj-info">
@@ -594,11 +602,11 @@
       <figure class="photo"><img src="assets/pdf/gsquare-4.jpg" alt="Layout roads and plots from above" loading="lazy"></figure>
     </div>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">23 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">23 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 24 SAMEERA -->
-<section class="sheet" aria-labelledby="sam-h">
+<section class="sheet" data-no="24" style="--p:80.0%" aria-labelledby="sam-h">
   <header class="sheet-head"><img src="assets/logo-dark.svg" alt="PAV Infra Developers"><span class="section-tag">Key projects · Land development</span></header>
   <div class="proj">
     <div class="proj-info">
@@ -617,11 +625,11 @@
       <figure class="photo"><img src="assets/pdf/sameera-4.jpg" alt="Sameera layout with city behind" loading="lazy"></figure>
     </div>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">24 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">24 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 25 SUSEE -->
-<section class="sheet sheet--dark" aria-labelledby="sus-h">
+<section class="sheet sheet--dark" data-no="25" style="--p:83.3%" aria-labelledby="sus-h">
   <header class="sheet-head"><img src="assets/logo.svg" alt="PAV Infra Developers"><span class="section-tag">Key projects · Land development</span></header>
   <div class="proj">
     <div class="proj-info">
@@ -640,11 +648,11 @@
       <figure class="photo"><img src="assets/pdf/susee-4.jpg" alt="Layout road with kerbs" loading="lazy"></figure>
     </div>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">25 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">25 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 26 RESIDENTIAL -->
-<section class="sheet" aria-labelledby="res-h">
+<section class="sheet" data-no="26" style="--p:86.7%" aria-labelledby="res-h">
   <header class="sheet-head"><img src="assets/logo-dark.svg" alt="PAV Infra Developers"><span class="section-tag">Key projects · Residential</span></header>
   <div class="reg-head">
     <div>
@@ -658,11 +666,11 @@
     <span class="arrow-badge" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
     <figure class="photo"><img src="assets/pdf/res-built.jpg" alt="The completed residence at dusk" loading="lazy"><figcaption>Execution</figcaption></figure>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">26 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">26 <span>/</span> 30</span></footer>
 </section>
 
 <!-- 27 PLOTTED DEVELOPMENTS -->
-<section class="sheet sheet--dark" aria-labelledby="plot-h">
+<section class="sheet sheet--dark" data-no="27" style="--p:90.0%" aria-labelledby="plot-h">
   <header class="sheet-head"><img src="assets/logo.svg" alt="PAV Infra Developers"><span class="section-tag">Key projects · Land development</span></header>
   <div class="reg-head">
     <div>
@@ -676,78 +684,11 @@
     <article class="card kp"><p class="num">7 <small>acres</small></p><h3>Green Valley Phase 1 &amp; 2, Nallampalayam</h3><p>Precast compound wall, road work (GSB, WMM, BM, BC), kerb stone, paver block and thermoplastic line with studs.</p></article>
     <article class="card kp"><p class="num">12.30 <small>acres</small></p><h3>Spring Fields, Sulur</h3><p>Compound wall, RCC drain work, road work and park work.</p></article>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">27 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">27 <span>/</span> 30</span></footer>
 </section>
 
-<!-- 28 ONGOING REGISTER -->
-<section class="sheet" aria-labelledby="ong-h">
-  <header class="sheet-head"><img src="assets/logo-dark.svg" alt="PAV Infra Developers"><span class="section-tag">Project register</span></header>
-  <div class="reg-head">
-    <div>
-      <p class="eyebrow">Ongoing projects · 18</p>
-      <h2 id="ong-h" class="display h-sm" style="margin-top:10px">Work in progress</h2>
-    </div>
-    <div class="chip-row"><span class="chip chip--brand">31 projects</span><span class="chip">18 ongoing</span><span class="chip">13 completed</span></div>
-  </div>
-  <table class="register">
-    <thead><tr><th>#</th><th>Client · Package</th><th>Location</th><th>Scope</th></tr></thead>
-    <tbody>
-      <tr><td>01</td><td>TATA Projects Ltd · Shaft Excavation</td><td>Kellys</td><td>Shaft excavation for Chennai Metro project</td></tr>
-      <tr><td>02</td><td>TATA Projects Ltd · Tunnel Muck Disposal</td><td>Perambur Barracks</td><td>Tunnel muck disposal for Chennai Metro project</td></tr>
-      <tr><td>03</td><td>TATA Projects Ltd · Station Excavation Work</td><td>Otteri</td><td>Station excavation work for Chennai Metro project</td></tr>
-      <tr><td>04</td><td>TATA Projects Ltd · D-Wall Muck Disposal Work</td><td>Pattalam</td><td>D-wall muck disposal for Chennai Metro project</td></tr>
-      <tr><td>05</td><td>TATA Projects Ltd · Nathamuni Ramp</td><td>Kolathur Ramp</td><td>D-wall muck disposal for Chennai Metro project</td></tr>
-      <tr><td>06</td><td>TATA Projects Ltd · Kolathur Ramp</td><td>Kolathur Junction</td><td>D-wall muck disposal for Chennai Metro project</td></tr>
-      <tr><td>07</td><td>Larsen &amp; Toubro Ltd · L&amp;T Technology Centre 4</td><td>Srinivasa Nagar</td><td>Excavation of earth</td></tr>
-      <tr><td>08</td><td>Larsen &amp; Toubro Ltd · L&amp;T ECV-02</td><td>Villivakkam Suburban</td><td>Pile boring for Chennai Metro projects</td></tr>
-      <tr><td>09</td><td>Larsen &amp; Toubro Ltd · L&amp;T Avinya</td><td>Villivakkam Bus Terminus</td><td>Excavation of earth</td></tr>
-      <tr><td>10</td><td>Larsen &amp; Toubro Ltd · Pile Muck Disposal</td><td>Nathamuni Station</td><td>Pile muck disposal for Chennai Metro projects</td></tr>
-      <tr><td>11</td><td>Larsen &amp; Toubro Ltd · L&amp;T Tower 3</td><td>Nathamuni Ramp</td><td>Excavation of earth</td></tr>
-      <tr><td>12</td><td>Larsen &amp; Toubro Ltd · L&amp;T Tower 4</td><td>Venu o al Metro</td><td>Excavation of earth</td></tr>
-      <tr><td>13</td><td>ITD Cementation India Ltd</td><td>Boat Club</td><td>Disposal of excavated D-wall muck</td></tr>
-      <tr><td>14</td><td>ITD Cementation India Ltd</td><td>Bharathidasan Road</td><td>Disposal of excavated D-wall muck</td></tr>
-      <tr><td>15</td><td>Sameera Estates Pvt Ltd</td><td>Chennai</td><td>Road work</td></tr>
-      <tr><td>16</td><td>Arrora</td><td>—</td><td>Road work</td></tr>
-      <tr><td>17</td><td>UltraTech Cement Ltd</td><td>Otteri</td><td>RMC supply</td></tr>
-      <tr><td>18</td><td>UltraTech Cement Ltd</td><td>Madhavaram</td><td>RMC supply</td></tr>
-    </tbody>
-  </table>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">28 <span>/</span> 32</span></footer>
-</section>
-
-<!-- 29 COMPLETED REGISTER -->
-<section class="sheet sheet--dark" aria-labelledby="cmp-h">
-  <header class="sheet-head"><img src="assets/logo.svg" alt="PAV Infra Developers"><span class="section-tag">Project register</span></header>
-  <div class="reg-head">
-    <div>
-      <p class="eyebrow">Completed projects · 13</p>
-      <h2 id="cmp-h" class="display h-md" style="margin-top:12px">Recently delivered</h2>
-    </div>
-    <p class="lede" style="max-width:480px">A selection of completed work for leading developers, metro contractors and industry.</p>
-  </div>
-  <table class="register">
-    <thead><tr><th>#</th><th>Client · Project</th><th>Location</th><th>Scope</th></tr></thead>
-    <tbody>
-      <tr><td>01</td><td>Larsen &amp; Toubro · Innovation Campus</td><td>Ramapuram</td><td>Excavation, backfilling, disposal</td></tr>
-      <tr><td>02</td><td>Casting Yard Development</td><td>Mutukadu</td><td>Renting of excavator with breaker, dumpers, roller and land development</td></tr>
-      <tr><td>03</td><td>G Square Realtors Pvt Ltd</td><td>Chennai</td><td>Road work, compound wall, site dozing, levelling and filling of good earth</td></tr>
-      <tr><td>04</td><td>Nova Life Space Pvt Ltd</td><td>Mannivakkam</td><td>Road work and filling of good earth</td></tr>
-      <tr><td>05</td><td>Nova Life Space Pvt Ltd</td><td>Iyyapanthangal</td><td>Road work</td></tr>
-      <tr><td>06</td><td>Sameera Foundations Pvt Ltd</td><td>Walajapet</td><td>Compound wall and filling of good earth</td></tr>
-      <tr><td>07</td><td>RK Reliable Real Estate</td><td>Udumalaipet</td><td>Road work</td></tr>
-      <tr><td>08</td><td>RK Reliable Real Estate</td><td>Chennai</td><td>Area cleaning work</td></tr>
-      <tr><td>09</td><td>Dineshchandra R Agarwal Infracon Pvt Ltd</td><td>Moolakadai Cross Road</td><td>Road work</td></tr>
-      <tr><td>10</td><td>J Kumar Infraprojects Ltd</td><td>Chembarambakkam</td><td>Drain and road work</td></tr>
-      <tr><td>11</td><td>Larsen &amp; Toubro Ltd</td><td>Chennai</td><td>Piling work for Chennai Metro projects</td></tr>
-      <tr><td>12</td><td>Nu Tech Realty Projects Pvt Ltd</td><td>Kolapakkam</td><td>Filling of good earth</td></tr>
-      <tr><td>13</td><td>EVP Film City</td><td>Chembarambakkam</td><td>Trade Centre</td></tr>
-    </tbody>
-  </table>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">29 <span>/</span> 32</span></footer>
-</section>
-
-<!-- 30 TRACK RECORD -->
-<section class="sheet sheet--paper" aria-labelledby="trk-h">
+<!-- 28 TRACK RECORD -->
+<section class="sheet sheet--paper" data-no="28" style="--p:93.3%" aria-labelledby="trk-h">
   <header class="sheet-head"><img src="assets/logo-dark.svg" alt="PAV Infra Developers"><span class="section-tag">Track record</span></header>
   <div class="reg-head">
     <div>
@@ -803,11 +744,11 @@
       <li><b>2020</b>Nursing college with hostel &amp; canteen, ~52,000 sq ft, Budhur – Redhills</li>
       <li><b>2020</b>Supply of road materials</li></ul></div>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">30 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">28 <span>/</span> 30</span></footer>
 </section>
 
-<!-- 31 CLIENTS -->
-<section class="sheet" aria-labelledby="cli-h">
+<!-- 29 CLIENTS -->
+<section class="sheet" data-no="29" style="--p:96.7%" aria-labelledby="cli-h">
   <header class="sheet-head"><img src="assets/logo-dark.svg" alt="PAV Infra Developers"><span class="section-tag">Clients</span></header>
   <div class="reg-head">
     <div>
@@ -816,33 +757,33 @@
     </div>
   </div>
   <div class="clients">
-    <div class="client"><img src="assets/clients/9.webp" alt="Larsen &amp; Toubro" loading="lazy"></div>
+    <div class="client"><img src="assets/clients/9.png" alt="Larsen &amp; Toubro" loading="lazy"></div>
     <div class="client"><img src="assets/pdf/logo-tata.png" alt="Tata Projects" loading="lazy"></div>
-    <div class="client"><img src="assets/clients/5.webp" alt="ITD Cementation" loading="lazy"></div>
-    <div class="client"><img src="assets/clients/6.webp" alt="Kamarajar Port Limited" loading="lazy"></div>
-    <div class="client"><img src="assets/clients/3.webp" alt="Afcons Infrastructure" loading="lazy"></div>
-    <div class="client"><img src="assets/clients/11.webp" alt="HCC" loading="lazy"></div>
-    <div class="client"><img src="assets/clients/10.webp" alt="NTECL" loading="lazy"></div>
-    <div class="client"><img src="assets/clients/7.webp" alt="IVRCL Infrastructures &amp; Projects" loading="lazy"></div>
-    <div class="client"><img src="assets/clients/8.webp" alt="Transrail Lighting" loading="lazy"></div>
-    <div class="client"><img src="assets/clients/4.webp" alt="Sical" loading="lazy"></div>
-    <div class="client"><img src="assets/clients/1.webp" alt="SPL Infrastructure" loading="lazy"></div>
-    <div class="client"><img src="assets/clients/2.webp" alt="P&amp;C Projects" loading="lazy"></div>
+    <div class="client"><img src="assets/clients/5.png" alt="ITD Cementation" loading="lazy"></div>
+    <div class="client"><img src="assets/clients/6.png" alt="Kamarajar Port Limited" loading="lazy"></div>
+    <div class="client"><img src="assets/clients/3.png" alt="Afcons Infrastructure" loading="lazy"></div>
+    <div class="client"><img src="assets/clients/11.png" alt="HCC" loading="lazy"></div>
+    <div class="client"><img src="assets/clients/10.png" alt="NTECL" loading="lazy"></div>
+    <div class="client"><img src="assets/clients/7.png" alt="IVRCL Infrastructures &amp; Projects" loading="lazy"></div>
+    <div class="client"><img src="assets/clients/8.png" alt="Transrail Lighting" loading="lazy"></div>
+    <div class="client"><img src="assets/clients/4.png" alt="Sical" loading="lazy"></div>
+    <div class="client"><img src="assets/clients/1.png" alt="SPL Infrastructure" loading="lazy"></div>
+    <div class="client"><img src="assets/clients/2.png" alt="P&amp;C Projects" loading="lazy"></div>
     <div class="client"><img src="assets/pdf/logo-gsquare.png" alt="G Square" loading="lazy"></div>
     <div class="client"><img src="assets/pdf/logo-sameera.png" alt="Sameera Land Developers" loading="lazy"></div>
     <div class="client"><img src="assets/pdf/logo-susee.png" alt="Susee" loading="lazy"></div>
   </div>
-  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">31 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>pavinfradevelopers.com</span><span class="page-no">29 <span>/</span> 30</span></footer>
 </section>
 
-<!-- 32 CONTACT -->
-<section class="sheet sheet--dark" aria-labelledby="con-h">
+<!-- 30 CONTACT -->
+<section class="sheet sheet--dark" data-no="30" style="--p:100.0%" aria-labelledby="con-h">
   <header class="sheet-head"><img src="assets/logo.svg" alt="PAV Infra Developers"><span class="section-tag">Contact</span></header>
   <div class="contact">
     <div class="stack">
       <p class="eyebrow">Get a quote</p>
       <h2 id="con-h" class="display h-lg">Let's lay your <span class="accent">foundation</span></h2>
-      <dl class="contact-list" style="margin-top:28px">
+      <dl class="contact-list" style="margin-top:20px">
         <div><dt>Office</dt><dd>No. 55, Kavinger Bharathidasan Road, Seethammal Colony Extension, Teynampet, Chennai – 600 018</dd></div>
         <div><dt>Phone</dt><dd><a href="tel:+914448645136">044 4864 5136</a> · <a href="tel:+919444935677">+91 94449 35677</a></dd></div>
         <div><dt>WhatsApp</dt><dd><a href="https://wa.me/919952048318">+91 99520 48318</a></dd></div>
@@ -853,12 +794,15 @@
       </dl>
     </div>
     <div class="stack">
-      <figure class="photo" style="flex:1;min-height:0"><img src="assets/site/gate.webp" alt="Aerial view of a finished entrance and approach road" loading="lazy"></figure>
+      <figure class="photo" style="flex:1;min-height:0"><img src="assets/site/gate.jpg" alt="Aerial view of a finished entrance and approach road" loading="lazy"></figure>
       <p class="tagline">“Creating Quality Urban Lifestyles, Building Stronger Communities”</p>
-      <div class="chip-row"><span class="chip chip--brand">ISO 9001:2015 Certified</span><span class="chip">Best Safety &amp; Performance Award</span></div>
+      <div class="downloads">
+        <a class="btn" href="PAV-Infra-Brochure.html" download data-dl="html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg>Download as HTML</a>
+        <a class="btn btn--ghost" href="PAV-Infra-Brochure.pdf" download data-dl="pdf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg>Download as PDF</a>
+      </div>
     </div>
   </div>
-  <footer class="sheet-foot"><span>© 2026 PAV Infra Developers. All rights reserved.</span><span class="page-no">32 <span>/</span> 32</span></footer>
+  <footer class="sheet-foot"><span>© 2026 PAV Infra Developers. All rights reserved.</span><span class="page-no">30 <span>/</span> 30</span></footer>
 </section>
 
 </main>
